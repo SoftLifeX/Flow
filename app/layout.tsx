@@ -3,7 +3,7 @@ import "@/styles/globals.css";
 import type { Metadata } from "next";
 export const metadata: Metadata = {
 	title: "TheFlow Party",
-	description: "Flow Party Website Clone By Devwithzain",
+	description: "Flow Party Website Clone",
 };
 export default function RootLayout({
 	children,
